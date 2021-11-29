@@ -36,3 +36,7 @@ Github link: [https://github.com/UMKC-APL-WebMobileProgramming/ICP12-tdctkz](htt
 ### [Source code](https://github.com/tdctkz/Mobile_ICP12/tree/main/sources/Firebase)
 
 ### [Output](https://github.com/tdctkz/Mobile_ICP12/tree/main/documents)
+![](https://github.com/tdctkz/Mobile_ICP12/blob/main/documents/output6.png)
+![](https://github.com/tdctkz/Mobile_ICP12/blob/main/documents/output7.png)
+![](https://github.com/tdctkz/Mobile_ICP12/blob/main/documents/output8.png)
+![](https://github.com/tdctkz/Mobile_ICP12/blob/main/documents/output9.png)
