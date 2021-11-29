@@ -4,32 +4,31 @@ SQLite, Firebase, and CRUD operations in both databases
 ***
 Github link: [https://github.com/UMKC-APL-WebMobileProgramming/ICP12-tdctkz](https://github.com/UMKC-APL-WebMobileProgramming/ICP12-tdctkz)
 ***
-### [Source code](https://github.com/tdctkz/Mobile_ICP10/tree/main/sources/EarthquakeApp)
-* **TODO: 1. Create a URL from the requestUrl string and make a GET request to it.**
+### SQLite
 
-Add the ability to create a new URL, retrieve information from it and save it as a JSON string, then parse the string to retrieve the required information.
+* This ICP involves the usage of SQLite database which is an open source embedded database. I were provided with the source code for an application that contains Employee and Employer activity.
 
-* **TODO: 2. Read from the Url Connection and store it as a string(jsonResponse)**
+* The Employer activity consists of the fields like: Company Name, Description and Established date and the Employee activity consists of the fields like: Employee first name, Last name, DOB, Job Role, Joining Date and Company Name.
 
-In order to save the data to read the URL. From the URL, I retrieve the contents using the openStream method.
+* I were asked to add the delete functionality to delete Employee and Employer details from the application and also update functionality to update the Employee details.
 
-* **TODO: 3. Parse the jsonResponse string obtained in step 2 above into JSONObject to extract the values of"mag","place","time","url"f or every earth quake and create corresponding Earthquake objects with them. Add each earthquake object to the list(earthquakes) and return it.**
+* The below is the source code for EmployerActivity.java class. I added the deleteFromDB() function in order to delete the records from the database.
 
-To extract desired values, I would have to parse the string I created. This can be done with the JSONObject class. An object of JSON is created which will be useful for storing information. Then create objects that will access the information I am looking for. The getJSONObject method will allow to return a JSON object and the getString method will return a string from the specified key.
+* I have created a instance for the database and used the Where clause to select the record to be deleted and after deleting the record an appropriate message is displayed on the screen.
 
-* **TODO: 4. Create a new intent to view the earthquake URI.Send the intent to launch a new activity**
+* The below is the source code for EmployeeActivity.java class. I have added UpdatetoDB() and deletefromDB() functions for deleting and updating the employee records.
 
- Intent browserIntent = new Intent(Intent.ACTION_VIEW, earthquakeUri);
+* Then I created instances for the database and used the Where clause to select the record to be deleted or updated and after performing the operation on the record an appropriate message is displayed on the screen.
+### [Source code](https://github.com/tdctkz/Mobile_ICP12/tree/main/sources/SQLite)
+### [Output](https://github.com/tdctkz/Mobile_ICP12/tree/main/documents)
+![](https://github.com/tdctkz/Mobile_ICP12/blob/main/documents/output1.png)
 
- startActivity(browserIntent);//opens info in new browser
+### Firebase
+* Firebase is a service designed for real time collaborative applications. In this ICP we were asked to add either 'logout' or 'delete' feature to the application.
 
-* **TODO 5: Add internet permission**
+* I have added Logout Feature to the application.
 
-In the AndroidManifest.xml file I added the internet permission for the code to work in the application. 
+* In the HomeActivity.java file I have added the functionality for Logout button. When we click on the logout button we will get redirected from home page to sign in page.
+### [Source code](https://github.com/tdctkz/Mobile_ICP12/tree/main/sources/Firebase)
 
-### [Output](https://github.com/tdctkz/Mobile_ICP10/tree/main/documents)
-![](https://github.com/tdctkz/Mobile_ICP10/blob/main/documents/Output1.png)
-![](https://github.com/tdctkz/Mobile_ICP10/blob/main/documents/Output2.png)
-![](https://github.com/tdctkz/Mobile_ICP10/blob/main/documents/Output3.png)
-![](https://github.com/tdctkz/Mobile_ICP10/blob/main/documents/Output4.png)
-![](https://github.com/tdctkz/Mobile_ICP10/blob/main/documents/Output5.png)
+### [Output](https://github.com/tdctkz/Mobile_ICP12/tree/main/documents)
