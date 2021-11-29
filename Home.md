@@ -28,11 +28,11 @@ Github link: [https://github.com/UMKC-APL-WebMobileProgramming/ICP12-tdctkz](htt
 ![](https://github.com/tdctkz/Mobile_ICP12/blob/main/documents/output5.png)
 
 ### Firebase
-* Firebase is a service designed for real time collaborative applications. In this ICP we were asked to add either 'logout' or 'delete' feature to the application.
+* Firebase is a service designed for real time collaborative applications. In this ICP I were asked to add either 'logout' or 'delete' feature to the application.
 
 * I have added Logout Feature to the application.
 
-* In the HomeActivity.java file I have added the functionality for Logout button. When we click on the logout button we will get redirected from home page to sign in page.
+* In the HomeActivity.java file I added the functionality for Logout button. When I click on the logout button we will get redirected from home page to sign in page.
 ### [Source code](https://github.com/tdctkz/Mobile_ICP12/tree/main/sources/Firebase)
 
 ### [Output](https://github.com/tdctkz/Mobile_ICP12/tree/main/documents)
