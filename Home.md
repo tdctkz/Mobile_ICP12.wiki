@@ -22,6 +22,10 @@ Github link: [https://github.com/UMKC-APL-WebMobileProgramming/ICP12-tdctkz](htt
 ### [Source code](https://github.com/tdctkz/Mobile_ICP12/tree/main/sources/SQLite)
 ### [Output](https://github.com/tdctkz/Mobile_ICP12/tree/main/documents)
 ![](https://github.com/tdctkz/Mobile_ICP12/blob/main/documents/output1.png)
+![](https://github.com/tdctkz/Mobile_ICP12/blob/main/documents/output2.png)
+![](https://github.com/tdctkz/Mobile_ICP12/blob/main/documents/output3.png)
+![](https://github.com/tdctkz/Mobile_ICP12/blob/main/documents/output4.png)
+![](https://github.com/tdctkz/Mobile_ICP12/blob/main/documents/output5.png)
 
 ### Firebase
 * Firebase is a service designed for real time collaborative applications. In this ICP we were asked to add either 'logout' or 'delete' feature to the application.
