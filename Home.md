@@ -1,8 +1,8 @@
 # Welcome to the Mobile_ICP12 wiki!
 ## Programming elements:
-RESTful Services, ListView, Adapter, Recycling, Multi-Threading, and Async Task
+SQLite, Firebase, and CRUD operations in both databases
 ***
-Github link: [https://github.com/UMKC-APL-WebMobileProgramming/ICP10-tdctkz](https://github.com/UMKC-APL-WebMobileProgramming/ICP10-tdctkz)
+Github link: [https://github.com/UMKC-APL-WebMobileProgramming/ICP12-tdctkz](https://github.com/UMKC-APL-WebMobileProgramming/ICP12-tdctkz)
 ***
 ### [Source code](https://github.com/tdctkz/Mobile_ICP10/tree/main/sources/EarthquakeApp)
 * **TODO: 1. Create a URL from the requestUrl string and make a GET request to it.**
